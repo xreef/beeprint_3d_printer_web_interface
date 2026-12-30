@@ -19,7 +19,7 @@
     "url": "https://github.com/xreef/beeprint_mks_wifi_mischianti"
   },
   "author": "Renzo Mischianti",
-  "license": "CC BY-NC-ND",
+  "license": "CC-BY-NC-SA-4.0",
   "homepage": "https://www.mischianti.org/category/project/web-interface-beeprint-for-mks-wifi/",
   "dependencies": {
     "@babel/core": "^7.12.3",
@@ -30,6 +30,7 @@
     "@formatjs/intl-relativetimeformat": "^9.2.2",
     "@material-ui/core": "^4.12.3",
     "@material-ui/icons": "^4.11.2",
+    "@wojtekmaj/enzyme-adapter-react-17": "^0.8.0",
     "@wojtekmaj/enzyme-adapter-react-17": "^0.8.0",
     "autoprefixer": "^10.0.2",
     "axios": "^0.21.1",

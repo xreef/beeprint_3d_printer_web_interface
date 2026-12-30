@@ -32,8 +32,8 @@ You can find It [here](https://github.com/xreef/MKS_WIFI_MISCHIANTI)
 - 30/12/2021 1.2   GCode sender
 - 14/12/2021 1.1   Add Camera rotation features
 
-### Limitations
-<a rel="license" href="http://creativecommons.org/licenses/by-nc-nd/3.0/it/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/3.0/it/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-nd/3.0/it/">Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Italy License</a>.
+### License & Contributions
+<a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)</a>. See [LICENSE.md](LICENSE.md) and [CONTRIBUTING.md](CONTRIBUTING.md) for full terms and the Pull Request Contributor License Agreement.
 
 ### Thanks to
 ![JetBrains Black Box Logo logo](https://resources.jetbrains.com/storage/products/company/brand/logos/jb_square.svg)
